@@ -10,7 +10,7 @@ The script renders a comprehensive layout composed of two analytical views:
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Simulates a dedicated high-amplitude field $\(E_{\text{laser}} = 2.55 \times 10^{15}$ V/m paired with a dynamic quantum jump decay function evaluating fractional mass-energy conversions.
+* **Mathematical Foundations:** Simulates a dedicated high-amplitude field $\(E_{\text{laser}} = 2.55 \times 10^{15}$ V/m) paired with a dynamic quantum jump decay function evaluating fractional mass-energy conversions.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Uses reproducible seed boundaries (`seed(101)`) to ensure exact tracking of threshold crossings and discrete event distribution.
 

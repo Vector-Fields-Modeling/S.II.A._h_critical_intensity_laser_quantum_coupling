@@ -6,7 +6,7 @@ This component implements the algorithmic definition and computational analysis 
 
 The script renders a comprehensive layout composed of two analytical views:
 * **Critical Intensity Laser (Quantum Coupling):** Tracks the relativistic Lorentz factor $\(\gamma\)$ evolution. It demonstrates the balance between steady field acceleration and probabilistic energy collapses caused by localized high-intensity peaks.
-* **Scale of Parameter $\(\chi_e\)$:** A specialized boundary layer chart mapping the invariant metric with fixed vertical constraints (-0.05 to 1.1). It evaluates how closely the system state couples to the Schwinger Critical Threshold $\(\chi_e = 1\)$, highlighted by a dashed reference line.
+* **Scale of Parameter $\(\chi_e\)$:** A specialized boundary layer chart mapping the invariant metric with fixed vertical constraints $(-0.05$ to $1.1)$. It evaluates how closely the system state couples to the Schwinger Critical Threshold $\(\chi_e = 1\)$, highlighted by a dashed reference line.
 
 ## 🛠️ Technical Details & Specifications
 
